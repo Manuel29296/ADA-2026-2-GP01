@@ -2,106 +2,127 @@
 
 Juan Manuel Carmona Villegas · Análisis y Diseño de Algoritmos · Universidad de Caldas · 2026-2
 
+Versión de la **entrega final**: algoritmo 3 (búsqueda por coordenadas, primera entrega) más los algoritmos 1, 2 y 4, cada uno con una variante.
+
 ## 1. Entorno
 
 | Elemento | Valor |
 |---|---|
-| Plataforma | Google Colab con GPU NVIDIA T4 (16 GB) |
-| Lenguaje | Python 3.12 (el de Colab) |
+| GPU (oráculo real) | Google Colab con NVIDIA T4 (16 GB) |
+| Lenguaje | Python 3.12 en Colab; Python ≥ 3.10 para las partes sin GPU |
 | Modelo | `Qwen/Qwen3-1.7B` en fp16 (alias `qwen17b`), modo pensamiento apagado |
-| Dependencias | `requirements.txt`: transformers, accelerate, bitsandbytes, nltk, spacy, emoji, langdetect, immutabledict; verificadores de `allenai/open-instruct` |
-| Pruebas | Cualquier sistema con Python ≥ 3.10 y `pytest`, sin GPU |
+| Dependencias GPU | transformers, accelerate, bitsandbytes, nltk, spacy, emoji, langdetect, immutabledict; verificadores de `allenai/open-instruct` (e IFBench al evaluar) |
+| Dependencias CPU | numpy, pandas, matplotlib, pytest (experimentos y pruebas) |
+| Lista completa | `requirements.txt` |
 
 ## 2. Arquitectura
 
 ```
 ADA-2026-2-GP01/
-├── busqueda_G01.ipynb        Búsqueda: produce entrega.json y registro_busqueda.csv
-├── evaluacion_G01.ipynb      Evaluación de entrega.json sobre datos de prueba
-├── entrega.json              Configuración final
-├── registro_busqueda.csv     Bitácora de evaluaciones
-├── utilidades.py             Validación de entrega.json y lectura de instancias
-├── tests/test_utilidades.py  Pruebas sin GPU
-├── oraculo.py                (curso) Caja negra: evaluar / validar
-├── ayudas.py                 (curso) Cargar modelo y datos, dividir, curva, entrega
-├── datos_visibles.json       (curso) 100 búsqueda + 87 validación + 263 descartadas
-└── docs/                     Manual técnico e informe
+├── algoritmos.py              Los 4 algoritmos + variantes (código propio)
+├── presupuesto.py             Contador con corte duro por B; adaptador al oráculo real
+├── oraculo_sintetico.py       Oráculo en CPU para los experimentos de tiempo
+├── utilidades.py              Validación de entrega.json y lectura de instancias
+├── algoritmos_gpu_G01.ipynb   Corre los algoritmos 1, 2 y 4 con el oráculo real (GPU)
+├── experimentos_G01.ipynb     Validación experimental de T(n) (CPU)
+├── evaluacion_G01.ipynb       Evalúa todas las entregas sobre datos de prueba
+├── busqueda_G01.ipynb         Algoritmo 3 (primera entrega)
+├── entrega.json               Configuración del algoritmo 3 (primera entrega)
+├── entregas/                  Un JSON por algoritmo de la entrega final
+│   ├── entrega_backtracking.json
+│   ├── entrega_successive_halving.json
+│   └── entrega_ucb1.json
+├── resultados_gpu/            Detalle de cada corrida en GPU (+ el reparto uniforme)
+├── resultados_experimentos/   Tablas CSV de los experimentos
+├── figuras/                   Gráficas de los experimentos
+├── registro_busqueda.csv      Bitácora del algoritmo 3
+├── tests/                     Pruebas sin GPU (test_utilidades.py, test_algoritmos.py)
+├── oraculo.py, ayudas.py, datos_visibles.json, proyecto_oraculo.ipynb   (curso, sin modificar)
+└── docs/                      Manual técnico e informes
 ```
 
 | Módulo | Responsabilidad |
 |---|---|
-| `oraculo.py` | Arma el prompt, genera con el modelo, verifica restricciones y guarda en caché. Se usa sin modificar y sin leerlo para decidir |
-| `ayudas.py` | Carga del modelo, lectura y partición de los datos, curva y escritura de `entrega.json` |
-| `utilidades.py` | Funciones propias sin GPU: `validar_config`, `cargar_entrega`, `leer_instancias` |
-| Notebook de búsqueda | Funciones `medir` y `guardar_registro`, y las fases del algoritmo |
-| Notebook de evaluación | Flujo completo de calificación, sin parámetros que editar |
+| `presupuesto.py` | `Contador`: envuelve cualquier evaluador, cuenta consultas (pares configuración-instancia nuevos), **lanza `PresupuestoAgotado` antes de gastar** si la petición no cabe en B, mide aparte el tiempo dentro del evaluador (G(N)) y permite restringir el espacio a un subespacio. `AdaptadorOraculo`: convierte el `Oraculo` del curso al formato 0/1 por instancia y genera en lotes llenos varias configuraciones a la vez (`exitos_lote`), usando el mismo caché del curso |
+| `algoritmos.py` | `backtracking`, `recocido`, `successive_halving` (+ `costo_sh`), `coordenadas`, `reparto_uniforme`, `ucb1`, `espacio`, `precision_real` |
+| `oraculo_sintetico.py` | Generador reproducible de instancias con la misma estructura de la reducción: familias de reglas, opciones que las cubren, conflictos entre ranuras y ruido por temperatura. Ofrece `cota_superior` para la poda estructural |
+| `oraculo.py` (curso) | Arma el prompt, genera, verifica y guarda en caché. No se modifica |
 
-## 3. Funcionamiento
+**Interfaz común.** Todo evaluador expone `ranuras`, `opciones`, `temperaturas`, `instancias` y `exitos(config, instancias) → [0/1, …]`. Por eso los mismos algoritmos corren sin cambios sobre el oráculo sintético (CPU) y sobre el real (GPU).
 
-### 3.1 Estructuras de datos
+## 3. Algoritmos
 
-- **Configuración**: diccionario `{"rol": 0..7, "estrategia": 0..7, "formato": 0..7, "estilo": 0..7, "cierre": 0..7, "temperatura": 0.0}`.
-- **Instancia**: diccionario con `prompt`, `ids` (familias de restricción), `kwargs` (parámetros de cada verificador), `restriccion` e `id`.
-- **Resultado del oráculo**: `precision` (fracción acertada), `trazas` (lista de fallos: `id`, `violo`, `salida`) y `n`.
-- **Registro**: lista de filas (número, fase, índices, temperatura, precisión, segundos, tres familias más violadas, nota), exportada a `registro_busqueda.csv`.
-- **Caché**: JSON en Google Drive, clave `modelo|huella_config|id_instancia|semilla`. Repetir una consulta cuesta 0 segundos.
+Notación: k ranuras, kᵢ opciones en la ranura i, |T| temperaturas, |C| = ∏kᵢ·|T| configuraciones, n instancias, B presupuesto de consultas. Las deducciones completas están en el informe.
 
-### 3.2 Algoritmo de búsqueda
+| # | Algoritmo + variante | Idea | Consultas (costo en GPU) | Tiempo del algoritmo |
+|---|---|---|---|---|
+| 1 | Backtracking con poda + **recocido simulado** | Árbol de decisiones ranura por ranura. Poda estructural en nodos internos (solo sintético) y poda por instancias en las hojas: si una hoja lleva *a* aciertos y le faltan *r* instancias y a + r ≤ mejor, se abandona. El recocido da el incumbente inicial | Peor caso \|C\|·n | O(\|C\|·n) peor caso |
+| 2 | Successive Halving + **temperatura** | Rondas: evaluar los sobrevivientes con nᵣ = min(n₀·2ʳ, n) instancias y pasar la mejor mitad (techo). Con 3 temperaturas el espacio se triplica | Σᵣ \|Cᵣ\|·(nᵣ − nᵣ₋₁) ≤ \|C\|·n₀·⌈log₂\|C\|⌉ | O(\|C\| log \|C\|) |
+| 3 | Búsqueda por coordenadas | Cambiar una ranura a la vez y quedarse con la mejor; para en un óptimo local | ≤ I·Σkᵢ·n | O(I·Σkᵢ·n) |
+| 4 | Reparto uniforme vs. **UCB1** | Uniforme: m = ⌊B/\|C\|⌋ instancias a cada candidato. UCB1: índice media + √(2 ln t / nⱼ); versión por lotes con 16 brazos por paso | Ambos ≤ B | Uniforme O(B); UCB1 O(B·K/b) |
 
-| Fase | Qué hace | Evaluaciones |
-|---|---|---|
-| 0 · Línea base | Mide el prompt sin instrucciones | 1 |
-| 1 · Cribado | Mide cada opción sola (las demás ranuras vacías) | 5 × 8 = 40 |
-| Poda por trazas | Descarta una opción si queda más de 2 puntos debajo de la base o si aumenta en 3 o más los fallos de alguna familia; conserva hasta 3 por ranura | 0 (usa lo medido) |
-| 2 · Ascenso sobre sobrevivientes | Parte de la mejor opción de cada ranura y cambia una ranura a la vez entre las sobrevivientes | ≤ 3 pasadas |
-| 3 · Ascenso sin poda | Desde el mejor punto, prueba las 8 opciones de cada ranura en contexto | ≤ 2 pasadas de 35 |
-| Validación | `oraculo.validar` con las 87 instancias de validación | 1 (87 consultas) |
-
-Resultado de la ejecución entregada: cribado 41 evaluaciones (con la base), fase 2 13, fase 3 70; total 124. Configuración final rol 3, estrategia 2, formato 0, estilo 3, cierre 3: 18 % en búsqueda y 21,8 % en validación.
-
-Todas las evaluaciones usan las mismas 100 instancias de búsqueda y la semilla 1, para que las precisiones sean comparables.
-
-### 3.3 Condiciones de parada
-
-- Fase 2: una pasada completa sin mejora estricta, o 3 pasadas.
-- Fase 3: una pasada completa sin mejora estricta, o 2 pasadas.
-- El resultado es un óptimo local: ninguna configuración que cambie una sola ranura (entre las evaluadas) lo supera. No es un óptimo global demostrado.
+**Corte por B.** Los algoritmos 2 y 4 y el recocido reciben un `Contador(…, B=…)`. Si la siguiente petición no cabe, se detienen sin gastar nada, devuelven lo mejor que tenían y marcan `agotado=True`. Esto corrige la observación de la primera entrega: antes solo se registraba el gasto.
 
 ## 4. Uso
 
-### 4.1 Notebook de búsqueda
+### 4.1 Algoritmos con el oráculo real (`algoritmos_gpu_G01.ipynb`, GPU)
 
-1. Abrir `busqueda_G01.ipynb` en Colab y elegir GPU T4.
-2. Celda 1 (instalación) y luego *Entorno de ejecución ▸ Reiniciar sesión*.
-3. Celdas 2 (modelo) y 3 (oráculo; autorizar Google Drive).
-4. Celdas A a H en orden. Las celdas F (análisis de fallos), G (validación y `entrega.json`) y H (curva de configuraciones completas y validación de la línea base) usan el caché.
+Requisitos en Google Drive: carpeta `ADA_G01` con `algoritmos.py` y `presupuesto.py`; el caché `oraculo_cache.json` en la raíz de "Mi unidad" (opcionalmente un segundo caché `oraculo_cache_2.json`, que se fusiona una sola vez).
 
-Salida: líneas como `# 12 [1-cribado] rol=- estr=2 form=- esti=- cier=- -> 16.0% (191 s) estrategia=2`, que indican el número de evaluación, la fase, la configuración, la precisión sobre 100 instancias, el tiempo y una nota. Al final se generan `entrega.json` y `registro_busqueda.csv`.
+1. Abrir en Colab con GPU T4. Celda 1 (instalación) y *Reiniciar sesión*.
+2. Celda 2 (modelo) y las dos celdas de la sección 3 (Drive, oráculo, subespacios y función `guardar`).
+3. Correr **una** sesión por vez; cada una es independiente:
 
-### 4.2 Notebook de evaluación
+| Sesión | Algoritmo | Espacio | B | Salida en `ADA_G01/resultados/` |
+|---|---|---|---|---|
+| 1 | Successive Halving + temperatura | 140 configuraciones sobrevivientes del cribado × 3 temperaturas = 420 | 3 300 | `entrega_successive_halving.json`, `resultado_successive_halving.json` |
+| 2 | Uniforme y UCB1 | las mismas 420 | 3 360 cada uno | `entrega_uniforme.json`, `entrega_ucb1.json` y sus `resultado_*.json` |
+| 3 | Recocido + backtracking | espacio podado de la primera entrega: 27 configuraciones, T = 0 | sin límite (exacto) | `entrega_backtracking.json`, `resultado_backtracking.json` |
 
-1. Abrir `evaluacion_G01.ipynb` en Colab con GPU T4.
-2. *Ejecutar todo*. La primera vez se reinicia solo; volver a usar *Ejecutar todo*.
-3. Dejar el archivo de prueba en `/content` o subirlo cuando se pida.
+Si Colab se desconecta, se repiten los pasos 1–2 y la sesión: lo ya generado sale del caché.
 
-Formato de entrada: igual que `datos_visibles.json` (lista JSON, objeto con una lista o JSONL), con `prompt`, `ids` y `kwargs` por instancia.
+**Formato de `resultado_*.json`:** `config`, `precision_busqueda`, `precision_validacion` (con `oraculo.validar`, 87 instancias no usadas para elegir), `B`, `consultas`, `generadas_gpu` (las que no estaban en caché), `segundos_gpu` (G(N)), `segundos_algoritmo`, `agotado`, `historial` (cada consulta nueva con su precisión y tiempo) y campos propios (`rondas`, `nodos`, `hojas`, `podas`, `abandonos`, `m`, `tiros`, `medias`, `recocido`, `teoria`).
 
-Salida: precisión sobre las instancias calificables y sobre el archivo completo, familias más violadas, y los archivos `resultados_evaluacion_G01.json` y `.csv`.
+### 4.2 Experimentos (`experimentos_G01.ipynb`, CPU)
 
-### 4.3 Pruebas
+*Ejecutar todo* con `oraculo_sintetico.py`, `presupuesto.py` y `algoritmos.py` en la misma carpeta (unos 2 minutos). Genera `figuras/*.png` y `resultados_experimentos/*.csv`. Columnas principales: `C` (\|C\|), `n`, `consultas`, `seg_total`, `seg_evaluador`, `seg_algoritmo`, y según el experimento `nodos`, `hojas`, `teoria_con_reuso`, `precision_real`, `optimo`, `brecha`, `arrep_uniforme`, `arrep_ucb1`.
+
+### 4.3 Evaluación (`evaluacion_G01.ipynb`, GPU)
+
+1. Abrir en Colab con GPU T4 y *Ejecutar todo* (la primera vez se reinicia solo; repetir *Ejecutar todo*).
+2. Datos de prueba: un `.json`/`.jsonl` en `/content`, o subirlo cuando se pida; sin datos, modo demostración con las 87 de validación.
+3. Opcional: verificadores adicionales como archivos `.py` con `INSTRUCTION_DICT` en `/content/verificadores/`.
+
+Evalúa `entrega.json` y los tres archivos de `entregas/` (las configuraciones repetidas salen del caché). Las instancias sin verificador **no se descartan**: se generan sus respuestas y se guardan para calificarlas aparte. Salidas: `resultados_evaluacion_G01.json` (precisión sobre calificables y sobre el archivo completo, por algoritmo) y `resultados_evaluacion_G01.csv` (una fila por algoritmo e instancia: acierto, primera restricción violada, o la respuesta si no hay verificador).
+
+### 4.4 Pruebas (sin GPU)
 
 ```bash
+pip install -r requirements.txt   # o solo: pip install pytest numpy
 python -m pytest -q tests
 ```
 
-Comprueban que `entrega.json` es válido, que se rechazan configuraciones mal formadas y que se leen correctamente archivos JSON, JSONL y los datos del curso.
+36 pruebas: formato de las entregas, corte por B sin gasto de más, caché sin cobro doble, exactitud del backtracking frente a fuerza bruta (con y sin cota estructural), costo de Successive Halving igual a la fórmula, respeto de B en uniforme y UCB1, y equivalencia entre la evaluación por lotes y la individual.
 
-## 5. Validación y límites
+## 5. Resultados de la ejecución entregada (GPU T4)
 
-- **Pruebas disponibles**: `tests/test_utilidades.py` (sin GPU) y la validación con `oraculo.validar` en el notebook de búsqueda.
-- **Ruido**: con 100 instancias, el error típico de la precisión es de unos 3,8 puntos; diferencias de 1 o 2 puntos no son concluyentes.
-- **Trazas parciales**: cada fallo informa solo la primera restricción violada.
-- **Costo**: unos 3,2 minutos por evaluación; la cuota gratuita de GPU de Colab puede agotarse tras varias horas de uso.
-- **Dependencia del modelo**: la configuración se buscó con `qwen17b`; con otro modelo puede rendir distinto.
-- **Datos privados**: el equipo no tiene acceso al conjunto de prueba de la profesora, que puede contener familias de restricciones nuevas.
-- **Pendiente para siguientes entregas**: algoritmo exacto con su T(n) deducido (semanas 5–6), heurísticas adicionales y validación experimental de tiempos.
+| Algoritmo | Configuración (rol, estr., formato, estilo, cierre, T) | Búsqueda | Validación | Consultas | Nuevas en GPU | G(N) | Algoritmo |
+|---|---|---|---|---|---|---|---|
+| 1 · Backtracking + recocido | 3, 2, 0, 2, 3, 0.0 | 17,0 % (100 inst.) | **21,8 %** | 2 700 | 1 337 | 49,1 min | 0,01 s |
+| 2 · Successive Halving + T | 0, 2, 0, 6, 3, 0.7 | 19,0 % (100 inst.) | 16,1 % | 3 236 | 2 858 | 72,1 min | 0,03 s |
+| 4 · Uniforme (comparación) | 0, 2, 0, 6, 3, 0.7 | 25,0 % (8 inst.) | 16,1 % | 3 360 | 1 586 | 36,7 min | 0,01 s |
+| 4 · UCB1 | 0, 2, 0, 6, 3, 0.7 | 27,3 % (11 inst.) | 16,1 % | 3 348 | 1 737 | 13,7 min | 0,53 s |
+| 3 · Coordenadas (1.ª entrega) | 3, 2, 0, 3, 3, 0.0 | 18,0 % (100 inst.) | 21,8 % | 12 400 | — | ≈ 6,6 h (124 × 3,2 min) | — |
+
+Línea base sin instrucciones: 16 % en búsqueda y 17,2 % en validación.
+
+## 6. Limitaciones
+
+- **El exacto solo es viable en un subespacio.** El espacio completo (32 768 configuraciones a T = 0) costaría 3,3 millones de consultas, unos 57 días de GPU a 1,5 s cada una. Por eso el backtracking se corrió sobre las 27 configuraciones del espacio podado: es exacto **respecto a ese subespacio y a las 100 instancias de búsqueda**, no respecto al espacio completo.
+- **Sin cota estructural en la GPU.** El oráculo real es una caja negra, así que la poda estructural solo existe en el oráculo sintético. En la GPU queda la poda por instancias, que con precisiones de alrededor del 17 % no puede activarse: con bloques de 25, el último punto de control deja 25 instancias por evaluar, y a + 25 ≤ 17 es imposible. En la corrida hubo 0 podas y 0 abandonos (27 hojas, 2 700 consultas = \|C\|·n).
+- **Ruido y maldición del ganador.** Con 100 instancias el error típico es de unos 4 puntos, y con 87 de unos 4,4. Elegir el máximo entre muchas estimaciones ruidosas sobreestima al ganador: la configuración elegida por los algoritmos 2 y 4 bajó de 19–27 % en búsqueda a 16,1 % en validación.
+- **Pocas instancias por candidato en el algoritmo 4.** Con m = 8, la precisión del reparto uniforme solo toma 9 valores posibles y hay muchos empates, que se rompen por el orden de los candidatos.
+- **UCB1 necesita B ≫ \|C\| para aprovechar su ventaja.** En la GPU, con B/\|C\| = 8, cada brazo recibió entre 7 y 11 instancias: el término de exploración √(2 ln t / nⱼ) ≈ 1,4 domina sobre diferencias de medias de unos 0,2, así que UCB1 se comporta casi como el reparto uniforme. En el experimento sintético la ventaja de UCB1 aparece con B/\|C\| = 32 (arrepentimiento 0,5 contra 5,3 puntos).
+- **Temperatura > 0 es aleatoria.** Las configuraciones con T = 0,3 o 0,7 se evaluaron con una sola semilla (1); otra semilla puede dar otra precisión.
+- **Tiempo de GPU no comparable entre algoritmos.** G(N) depende del tamaño de los lotes: UCB1 manda 16 configuraciones por llamada (0,47 s por consulta), mientras el backtracking evalúa una configuración por bloque (2,2 s por consulta). El costo comparable es el número de consultas.
+- **Dependencia del modelo.** Las configuraciones se buscaron con `qwen17b`; con otro modelo pueden rendir distinto.

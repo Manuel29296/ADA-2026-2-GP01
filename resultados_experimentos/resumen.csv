@@ -1,0 +1,7 @@
+experimento,afirmación,se cumple
+1a/1b,Backtracking sin poda: consultas = |C|·n y tiempo lineal en |C|·n,True
+1c,"Con poda: mismo óptimo, fracción de nodos visitados (|C| máx.)",3.00% de los nodos
+1d,Recocido + backtracking da el mismo óptimo con menos hojas,True
+2,Successive Halving: consultas = Σ|Cᵣ|(nᵣ−nᵣ₋₁) exactamente,True
+3,Coordenadas: semillas atrapadas en óptimo local,15 de 20
+4,"UCB1 con arrepentimiento ≤ uniforme (media, todos los B)",True

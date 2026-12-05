@@ -6,56 +6,69 @@
 |---|---|
 | Integrante | Juan Manuel Carmona Villegas |
 | Grupo / subproyecto | G01 · Proyecto Oráculo (búsqueda de configuración de prompt) |
-| Entrega | Primera entrega (semanas 1–4): formalización, NP-dureza y solución base |
+| Entrega | **Entrega final**: algoritmos 1, 2 y 4 con una variante cada uno (el algoritmo 3 es el de la primera entrega) |
 | Versión entregada | rama `main` |
 | Repositorio base | Fork de [JuManoel/ADA-2026-2-GP01](https://github.com/JuManoel/ADA-2026-2-GP01) |
 
 ## El problema
 
-Elegir un índice (0–7) para cada una de las cinco ranuras del prompt (`rol`, `estrategia`, `formato`, `estilo`, `cierre`) y una temperatura, para que el modelo Qwen3-1.7B cumpla el mayor número posible de restricciones verificables. Hay 8⁵ = 32 768 configuraciones y evaluar una sobre las 100 instancias de búsqueda tarda unos 3,2 minutos en una GPU T4: probarlas todas tomaría unos 73 días. La solución base encuentra una buena configuración evaluando 124 (0,38 % del espacio).
+Elegir un índice (0–7) para cada una de las cinco ranuras del prompt (`rol`, `estrategia`, `formato`, `estilo`, `cierre`) y una temperatura (0.0, 0.3 o 0.7), para que el modelo Qwen3-1.7B cumpla el mayor número posible de restricciones verificables. Hay 8⁵ × 3 = 98 304 configuraciones y cada consulta (una configuración sobre una instancia) cuesta entre 0,5 y 2 s de GPU T4, así que el costo que importa es el **número de consultas**, limitado por un presupuesto B.
 
-## Resultado
+## Algoritmos y resultados
 
-| | |
-|---|---|
-| Configuración (`entrega.json`) | `rol 3 · estrategia 2 · formato 0 · estilo 3 · cierre 3 · temperatura 0.0` |
-| Precisión en búsqueda (100 instancias) | **18 %** (sin instrucciones: 16 %) |
-| Precisión en validación (`oraculo.validar`, 87 instancias) | **21,8 %** (sin instrucciones: 17,2 %) |
-| Evaluaciones usadas | 124 de 32 768 posibles (0,38 %) |
-| Garantía | Mejor configuración encontrada (óptimo local respecto a cambiar una ranura). **No** es un óptimo global demostrado |
+| # | Algoritmo + variante | Entrega | Validación (87 inst.) | Consultas |
+|---|---|---|---|---|
+| 1 | Backtracking con poda + recocido simulado | `entregas/entrega_backtracking.json` | **21,8 %** | 2 700 |
+| 2 | Successive Halving + temperatura | `entregas/entrega_successive_halving.json` | 16,1 % | 3 236 (B = 3 300) |
+| 3 | Búsqueda por coordenadas (primera entrega) | `entrega.json` | 21,8 % | 12 400 |
+| 4 | Reparto adaptativo UCB1 (comparado con uniforme) | `entregas/entrega_ucb1.json` | 16,1 % | 3 348 (B = 3 360) |
 
-La nota final no sale de estos números: la profesora evalúa `entrega.json` sobre un conjunto de prueba privado con `evaluacion_G01.ipynb`.
+Línea base sin instrucciones: 17,2 % en validación. El detalle de cada corrida (consultas, tiempo de GPU G(N), tiempo del algoritmo, historial) está en `resultados_gpu/`. La validación experimental de las funciones de eficiencia, con el oráculo sintético, está en `experimentos_G01.ipynb`, `figuras/` y `resultados_experimentos/`.
+
+La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sobre su conjunto de prueba privado.
 
 ## Archivos
 
 | Archivo | Qué es |
 |---|---|
-| `busqueda_G01.ipynb` | **Notebook de búsqueda**: línea base, cribado, poda por trazas, ascenso por coordenadas, análisis de fallos y validación |
-| `evaluacion_G01.ipynb` | **Notebook de evaluación**: carga `entrega.json` y la evalúa sobre los datos de prueba, sin editar nada |
-| `entrega.json` | Configuración final (grupo, configuración, semana) |
-| `registro_busqueda.csv` | Todas las configuraciones evaluadas con su precisión y las reglas que más fallaron |
-| `utilidades.py` | Validación de `entrega.json` y lectura de datos de prueba (sin GPU) |
-| `tests/test_utilidades.py` | Pruebas sencillas sin GPU |
-| `requirements.txt` | Dependencias |
+| `algoritmos.py` | Los algoritmos: `backtracking`, `recocido`, `successive_halving`, `coordenadas`, `reparto_uniforme`, `ucb1` |
+| `presupuesto.py` | `Contador` con corte duro por B y separación del tiempo de GPU; `AdaptadorOraculo` para el oráculo real |
+| `oraculo_sintetico.py` | Oráculo en CPU con óptimo conocido, para medir tiempos con tamaños crecientes |
+| `algoritmos_gpu_G01.ipynb` | **Corridas en GPU** de los algoritmos 1, 2 y 4 (con sus salidas) |
+| `experimentos_G01.ipynb` | **Validación experimental**: consultas y tiempos medidos contra la T(n) teórica (CPU) |
+| `evaluacion_G01.ipynb` | **Notebook de evaluación**: evalúa las 4 entregas sobre los datos de prueba, sin editar nada |
+| `busqueda_G01.ipynb` | Algoritmo 3 (primera entrega) |
+| `entrega.json`, `entregas/` | Una configuración por algoritmo |
+| `resultados_gpu/` | Resultado de cada corrida en GPU (incluido el reparto uniforme de comparación) |
+| `figuras/`, `resultados_experimentos/` | Gráficas y tablas de los experimentos |
+| `registro_busqueda.csv` | Bitácora del algoritmo 3 |
+| `utilidades.py` | Validación de las entregas y lectura de datos de prueba |
+| `tests/` | 36 pruebas sin GPU |
 | `docs/MANUAL_TECNICO.md` | Manual técnico |
-| `docs/Informe_Primera_Entrega_G01.pdf` | Informe académico (formalización y NP-dureza) |
+| `docs/` | Informes de la primera entrega y de la entrega final |
 | `oraculo.py`, `ayudas.py`, `datos_visibles.json`, `proyecto_oraculo.ipynb` | Archivos del curso, sin modificar |
 
 ## Cómo ejecutar
 
-**Notebook de búsqueda** (Google Colab, GPU T4): abrir `busqueda_G01.ipynb` en Colab, elegir *Entorno de ejecución ▸ Cambiar tipo ▸ T4 GPU*, correr la celda 1, reiniciar el entorno y correr las demás en orden. El caché se guarda en Google Drive.
+**Evaluación** (Colab, GPU T4): abrir `evaluacion_G01.ipynb` y usar *Ejecutar todo* (dos veces la primera vez, porque se reinicia solo tras instalar). Toma los datos de prueba de `/content` o pide subirlos; sin datos, corre en modo demostración con las 87 instancias de validación.
 
-**Notebook de evaluación** (Google Colab, GPU T4): abrir `evaluacion_G01.ipynb` y usar *Ejecutar todo* (dos veces la primera vez, porque se reinicia solo tras instalar). Toma los datos de prueba de `/content` o pide subirlos; sin datos, corre en modo demostración con las 87 instancias de validación.
+**Algoritmos en GPU** (Colab, GPU T4): ver la sección 4.1 del manual técnico. Requiere en Drive la carpeta `ADA_G01` con `algoritmos.py` y `presupuesto.py`. Cada algoritmo es una sesión independiente; el caché en Drive evita repetir consultas.
 
-**Pruebas** (cualquier computador con Python 3.10+, sin GPU):
+**Experimentos** (cualquier computador, sin GPU, unos 2 minutos):
 
 ```bash
-pip install pytest
+pip install -r requirements.txt
+jupyter nbconvert --to notebook --execute experimentos_G01.ipynb
+```
+
+**Pruebas** (sin GPU):
+
+```bash
 python -m pytest -q tests
 ```
 
-Resultado esperado: todas las pruebas pasan.
+Resultado esperado: `36 passed`.
 
 ## Versiones
 
-Python 3.12 (Colab) · modelo `Qwen/Qwen3-1.7B` (alias `qwen17b`) · temperatura 0.0 · semilla 1.
+Python 3.12 (Colab) · modelo `Qwen/Qwen3-1.7B` (alias `qwen17b`) · semilla 1 · GPU NVIDIA T4.

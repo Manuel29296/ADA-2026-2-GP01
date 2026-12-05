@@ -76,3 +76,11 @@ def test_datos_visibles_del_curso_se_leen(tmp_path):
     if not os.path.exists(ruta):
         pytest.skip("datos_visibles.json no está junto a las pruebas")
     assert len(leer_instancias(ruta)) == 187
+
+
+@pytest.mark.parametrize("nombre", ["backtracking", "successive_halving", "ucb1"])
+def test_entregas_finales_son_validas(nombre):
+    """Cada algoritmo de la entrega final tiene su JSON con el formato del curso."""
+    grupo, semana, config = cargar_entrega(os.path.join(RAIZ, "entregas", f"entrega_{nombre}.json"))
+    assert grupo == "G01" and semana >= 1
+    assert set(config) == set(RANURAS) | {"temperatura"}

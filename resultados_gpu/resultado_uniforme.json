@@ -1,0 +1,5903 @@
+{
+ "algoritmo": "uniforme",
+ "config": {
+  "rol": 0,
+  "estrategia": 2,
+  "formato": 0,
+  "estilo": 6,
+  "cierre": 3,
+  "temperatura": 0.7
+ },
+ "precision_busqueda": 0.25,
+ "precision_validacion": 0.16091954022988506,
+ "B": 3360,
+ "consultas": 3360,
+ "generadas_gpu": 1586,
+ "segundos_total": 2202.7138540450005,
+ "segundos_gpu": 2202.7031939549997,
+ "segundos_algoritmo": 0.010660090000783384,
+ "agotado": false,
+ "historial": [
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713561245
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713565651
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7135688219996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713571526
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713574081
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713576792
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713579313
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7135818509996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7135846170004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7135881020004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7135907559996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7135934340004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7135960039996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713598833
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136017149996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7136047229997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713607486
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.7136100770003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713613037
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713615994
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136189459998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136220820003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136245599995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713627117
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713629981
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136325419997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136350809997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136376420003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136398800003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713642433
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136451260003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713648344
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713651346
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713654319
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.713656973
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713659328
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7136621580003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713664434
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713667107
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713669648
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136721650004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713674625
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713677023
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713679497
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136883780004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.71369124
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7136938229996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713696252
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7136986779997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71370142
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7137038809997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137064400004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713709724
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713712566
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713715217
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713717578
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713720707
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713723267
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137257040004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713727904
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713730394
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137325920003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713734819
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713736934
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137401480004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713743534
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137459570004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137484940004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713751464
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137562119997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713758641
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137615740003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713764217
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7137664089996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7137687269997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713771064
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7137748659998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713778108
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713780479
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713782787
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713785414
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713787762
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713790056
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 0,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713792697
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713795074
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7137976269996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713799923
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713801891
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7138041480002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7138065070003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138088809997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713811126
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138141610003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713816896
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713824298
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138275879997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713830091
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713832552
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713835361
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713837679
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71383996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713842479
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713847805
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713850413
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713852737
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138551870003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713857377
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713859759
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713863281
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7138668549997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713869677
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7138720989997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7138743289997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7138764809997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.7138786980004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.713880976
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.713883249
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713885514
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138875990004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138897209998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138919159997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713895211
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7138972519997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71389936
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713901637
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713903858
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71390607
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139082249996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713911086
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139141119997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139166670004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139192679997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713921494
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139236820003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139259289997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139283139995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139305869996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139326260003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713934597
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713936721
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713938819
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139407180002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139430770003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713945009
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713946901
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.713949094
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139510489997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139529610004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139554220003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713957619
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713959547
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713961607
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139640960004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139660889998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713967996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713970046
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.713975531
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.713977663
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.713979882
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139822359995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139842340002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7139868309996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713989217
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713991427
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713993954
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.713996011
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7139979840003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 2,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140001119997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714002097
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7140042989995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140062890003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714008494
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.7140124239995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140153809996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140178930003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140203420004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714022657
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714024811
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.7140270299997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.714029287
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.7140313869995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.714033636
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.714035809
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714038276
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140409860003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714042965
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71404504
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7140470619997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140492199997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714051694
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714054149
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140564769998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714059082
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140613169995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714063986
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714066294
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714068491
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714070434
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140724359997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714074466
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140770879996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714079489
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7140818669995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71408419
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714086395
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714089027
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7140913470002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7140936590004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714095999
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7140981720004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141004389996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714102821
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714104877
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141069669997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141088850003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141116410003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714113899
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714116219
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7141180749995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141200409997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.71412212
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714124049
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7141264049997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7141288289995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714131027
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714133038
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141351439996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7141371790003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141394970004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714141796
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714143761
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714145809
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141486909995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714187761
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7141914639997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7141968919996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714204266
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142076130003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714210125
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142130390002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142156299997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714217766
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714219941
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714221862
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142239470004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142261890003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142283639996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714230498
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142326719995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714235949
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714238038
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 3,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714240081
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142422119996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714244095
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714246103
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142480909997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714250426
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142525540003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142548210004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142571759996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142592600003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142616929996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142639619997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714266205
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714268373
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714270534
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142726129996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7142746399995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714277643
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714280192
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714282502
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714284306
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142864019997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714288217
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142900030003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714291921
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714293868
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.71429575
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142977229996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7142996410003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714301633
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143035139998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143054420003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714307448
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714309999
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714312135
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7143141999995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7143163949995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143189030003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143210149998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714323233
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714325215
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143274
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143293930003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714331305
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714333842
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143359889997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143379560002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143401699996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714342081
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714344534
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714346777
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71434907
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7143511739996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7143535220002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143556660003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714357606
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714359595
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714362402
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7143654129995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714367974
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143701859995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714375245
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143775900004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714379993
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714382411
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143848529995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714387025
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714389353
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714391691
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714394029
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143963299995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7143985249995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714401149
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714403248
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144055910003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714407898
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.71441024
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144123059998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144141950002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714416109
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714434138
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144365080003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7144386649998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.71444101
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 5,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7144436460003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7144457490003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714447814
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144501089997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714452653
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714455071
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714457491
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144603509996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144627440002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714465266
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714468241
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7144707139996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7144732549996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144754869996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144776349996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714479919
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714482016
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714485298
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714488855
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714491261
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7144933869995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 2,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714495534
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714497936
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145001319996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714502459
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145050339996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714507648
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145101489996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145124979997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145150939996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145177270004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145207410003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714523244
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145254999996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145279859997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145304899996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145329920004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145354839995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714537989
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145407380003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145432529996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.25,
+   "segundos": 2202.7145455130003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714548156
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714550869
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714553412
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714555765
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714557843
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145600229996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714562272
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714564469
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145671749995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714570112
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714572576
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145753309997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7145773869997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714579632
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714582154
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145844770002
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714586954
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714589323
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145916179998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714593967
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714596516
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 6,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7145986939995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146009059998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714603941
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 0,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7146068989996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7146093849997
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7146115960004
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 1,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714614011
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146165530003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146188079996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 2,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146214289996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714624006
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714626469
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 3,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714628867
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714631498
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7146344889998
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 5,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146368759995
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146395789996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.714642047
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 6,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.0,
+   "segundos": 2202.7146441180003
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.0
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.714646196
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.3
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7146486559996
+  },
+  {
+   "consultas": 3360,
+   "config": {
+    "rol": 6,
+    "estrategia": 7,
+    "formato": 0,
+    "estilo": 7,
+    "cierre": 3,
+    "temperatura": 0.7
+   },
+   "n": 8,
+   "precision": 0.125,
+   "segundos": 2202.7146512130003
+  }
+ ],
+ "m": 8
+}

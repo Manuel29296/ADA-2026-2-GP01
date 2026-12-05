@@ -1,4 +1,4 @@
-# Para ejecutar los notebooks en Google Colab (GPU T4). Colab ya trae torch.
+# Notebooks con GPU (Google Colab, T4). Colab ya trae torch.
 bitsandbytes>=0.46.1
 transformers
 accelerate
@@ -7,5 +7,8 @@ spacy
 emoji
 langdetect
 immutabledict
-# Pruebas sin GPU
+# Experimentos y pruebas sin GPU (cualquier computador con Python >= 3.10)
+numpy
+pandas
+matplotlib
 pytest
