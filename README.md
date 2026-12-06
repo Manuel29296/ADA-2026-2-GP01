@@ -23,7 +23,9 @@ Elegir un índice (0–7) para cada una de las cinco ranuras del prompt (`rol`, 
 | 3 | Búsqueda por coordenadas (primera entrega) | `entrega.json` | 21,8 % | 12 400 |
 | 4 | Reparto adaptativo UCB1 (comparado con uniforme) | `entregas/entrega_ucb1.json` | 16,1 % | 3 348 (B = 3 360) |
 
-Línea base sin instrucciones: 17,2 % en validación. El detalle de cada corrida (consultas, tiempo de GPU G(N), tiempo del algoritmo, historial) está en `resultados_gpu/`. La validación experimental de las funciones de eficiencia, con el oráculo sintético, está en `experimentos_G01.ipynb`, `figuras/` y `resultados_experimentos/`.
+Línea base sin instrucciones: 17,2 % en validación. **Robustez frente a la semilla (Sesión 4):** la configuración con T = 0.7 elegida por los algoritmos 2 y 4 se validó con 5 semillas y dio 16,1 % ± 1,8 (mín. 13,8 %, máx. 18,4 %), siempre por debajo del 21,8 % de la configuración con T = 0.0 del backtracking (`resultados_gpu/robustez_semillas.json`). La configuración más confiable del proyecto es la de temperatura 0.0.
+
+El detalle de cada corrida (consultas, tiempo de GPU G(N), tiempo del algoritmo, historial) está en `resultados_gpu/`. La validación experimental de las funciones de eficiencia, con el oráculo sintético, está en `experimentos_G01.ipynb`, `figuras/` y `resultados_experimentos/`.
 
 La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sobre su conjunto de prueba privado.
 
@@ -34,7 +36,7 @@ La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sob
 | `algoritmos.py` | Los algoritmos: `backtracking`, `recocido`, `successive_halving`, `coordenadas`, `reparto_uniforme`, `ucb1` |
 | `presupuesto.py` | `Contador` con corte duro por B y separación del tiempo de GPU; `AdaptadorOraculo` para el oráculo real |
 | `oraculo_sintetico.py` | Oráculo en CPU con óptimo conocido, para medir tiempos con tamaños crecientes |
-| `algoritmos_gpu_G01.ipynb` | **Corridas en GPU** de los algoritmos 1, 2 y 4 (con sus salidas) |
+| `algoritmos_gpu_G01.ipynb` | **Corridas en GPU** de los algoritmos 1, 2 y 4, y la Sesión 4 de robustez frente a la semilla (con sus salidas) |
 | `experimentos_G01.ipynb` | **Validación experimental**: consultas y tiempos medidos contra la T(n) teórica (CPU) |
 | `evaluacion_G01.ipynb` | **Notebook de evaluación**: evalúa las 4 entregas sobre los datos de prueba, sin editar nada |
 | `busqueda_G01.ipynb` | Algoritmo 3 (primera entrega) |
@@ -45,7 +47,7 @@ La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sob
 | `utilidades.py` | Validación de las entregas y lectura de datos de prueba |
 | `tests/` | 36 pruebas sin GPU |
 | `docs/MANUAL_TECNICO.md` | Manual técnico |
-| `docs/` | Informes de la primera entrega y de la entrega final |
+| `docs/` | Informes de la primera entrega y de la entrega final (`Informe_Final_G01.pdf`) |
 | `oraculo.py`, `ayudas.py`, `datos_visibles.json`, `proyecto_oraculo.ipynb` | Archivos del curso, sin modificar |
 
 ## Cómo ejecutar

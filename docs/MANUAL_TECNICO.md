@@ -78,6 +78,7 @@ Requisitos en Google Drive: carpeta `ADA_G01` con `algoritmos.py` y `presupuesto
 | 1 | Successive Halving + temperatura | 140 configuraciones sobrevivientes del cribado × 3 temperaturas = 420 | 3 300 | `entrega_successive_halving.json`, `resultado_successive_halving.json` |
 | 2 | Uniforme y UCB1 | las mismas 420 | 3 360 cada uno | `entrega_uniforme.json`, `entrega_ucb1.json` y sus `resultado_*.json` |
 | 3 | Recocido + backtracking | espacio podado de la primera entrega: 27 configuraciones, T = 0 | sin límite (exacto) | `entrega_backtracking.json`, `resultado_backtracking.json` |
+| 4 | Robustez frente a la semilla | la configuración con T = 0.7 de los algoritmos 2 y 4 con semillas 1–5, la misma con T = 0.0 y la del backtracking | 435 consultas de validación | `robustez_semillas.json` |
 
 Si Colab se desconecta, se repiten los pasos 1–2 y la sesión: lo ya generado sale del caché.
 
@@ -123,6 +124,6 @@ Línea base sin instrucciones: 16 % en búsqueda y 17,2 % en validación.
 - **Ruido y maldición del ganador.** Con 100 instancias el error típico es de unos 4 puntos, y con 87 de unos 4,4. Elegir el máximo entre muchas estimaciones ruidosas sobreestima al ganador: la configuración elegida por los algoritmos 2 y 4 bajó de 19–27 % en búsqueda a 16,1 % en validación.
 - **Pocas instancias por candidato en el algoritmo 4.** Con m = 8, la precisión del reparto uniforme solo toma 9 valores posibles y hay muchos empates, que se rompen por el orden de los candidatos.
 - **UCB1 necesita B ≫ \|C\| para aprovechar su ventaja.** En la GPU, con B/\|C\| = 8, cada brazo recibió entre 7 y 11 instancias: el término de exploración √(2 ln t / nⱼ) ≈ 1,4 domina sobre diferencias de medias de unos 0,2, así que UCB1 se comporta casi como el reparto uniforme. En el experimento sintético la ventaja de UCB1 aparece con B/\|C\| = 32 (arrepentimiento 0,5 contra 5,3 puntos).
-- **Temperatura > 0 es aleatoria.** Las configuraciones con T = 0,3 o 0,7 se evaluaron con una sola semilla (1); otra semilla puede dar otra precisión.
+- **Temperatura > 0 es aleatoria.** Durante la búsqueda, las configuraciones con T = 0,3 o 0,7 se evaluaron con una sola semilla (1). Para medir ese efecto, la Sesión 4 validó la configuración ganadora con T = 0.7 con las semillas 1 a 5: 16,1 % ± 1,8 (mín. 13,8 %, máx. 18,4 %), siempre por debajo del 21,8 % de la configuración del backtracking con T = 0.0. La misma configuración con T = 0.0 dio 17,2 %, igual a la línea base: su ventaja en búsqueda fue sesgo de selección.
 - **Tiempo de GPU no comparable entre algoritmos.** G(N) depende del tamaño de los lotes: UCB1 manda 16 configuraciones por llamada (0,47 s por consulta), mientras el backtracking evalúa una configuración por bloque (2,2 s por consulta). El costo comparable es el número de consultas.
 - **Dependencia del modelo.** Las configuraciones se buscaron con `qwen17b`; con otro modelo pueden rendir distinto.
