@@ -1,0 +1,57 @@
+========================================================================
+Proyecto Oráculo · G01 · control 'sh'
+Fecha: 2026-12-06 20:39:28   Python 3.13.18
+Comando: python controles_G01.py sh
+Parámetros: {"k": 5, "m": 8, "n": 100, "n0": 1, "semilla": 1, "B": null, "temperaturas": null, "redondeo": "piso"}
+========================================================================
+
+--- Espacio: 8^5 x 1 temperatura(s) [0.0] = 32,768 configuraciones ---
+ronda    |C_r|   n_r   pasan   |C_r|·n_r   pagadas  mejor
+    0   32,768     1  16,384      32,768    32,768   1.00
+    1   16,384     2   8,192      32,768    16,384   0.50
+    2    8,192     4   4,096      32,768    16,384   0.75
+    3    4,096     8   2,048      32,768    16,384   0.62
+    4    2,048    16   1,024      32,768    16,384   0.62
+    5    1,024    32     512      32,768    16,384   0.53
+    6      512    64     256      32,768    16,384   0.45
+    7      256   100     128      25,600     9,216   0.47
+    8      128   100      64      12,800         0   0.47
+    9       64   100      32       6,400         0   0.47
+   10       32   100      16       3,200         0   0.47
+   11       16   100       8       1,600         0   0.47
+   12        8   100       4         800         0   0.47
+   13        4   100       2         400         0   0.47
+   14        2   100       1         200         0   0.47
+Consultas (fórmula Σ|C_r|·n_r) ... 280,376   teoría: 280,376
+Consultas pagadas con caché ...... 140,288   teoría: 140,288
+Rondas: 15   agotado: False
+Configuración elegida: {'rol': 2, 'estrategia': 3, 'formato': 2, 'estilo': 4, 'cierre': 2, 'temperatura': 0.0}
+Precisión estimada 47.00%   precisión real (n=100) 47.00%
+Tiempo total 1.09 s  (evaluador 0.32 s, algoritmo 0.77 s)
+¿Coincide con la teoría? SÍ
+
+--- Espacio: 8^5 x 3 temperatura(s) [0.0, 0.3, 0.7] = 98,304 configuraciones ---
+ronda    |C_r|   n_r   pasan   |C_r|·n_r   pagadas  mejor
+    0   98,304     1  49,152      98,304    98,304   1.00
+    1   49,152     2  24,576      98,304    49,152   1.00
+    2   24,576     4  12,288      98,304    49,152   1.00
+    3   12,288     8   6,144      98,304    49,152   0.75
+    4    6,144    16   3,072      98,304    49,152   0.69
+    5    3,072    32   1,536      98,304    49,152   0.56
+    6    1,536    64     768      98,304    49,152   0.47
+    7      768   100     384      76,800    27,648   0.48
+    8      384   100     192      38,400         0   0.48
+    9      192   100      96      19,200         0   0.48
+   10       96   100      48       9,600         0   0.48
+   11       48   100      24       4,800         0   0.48
+   12       24   100      12       2,400         0   0.48
+   13       12   100       6       1,200         0   0.48
+   14        6   100       3         600         0   0.48
+   15        3   100       1         300         0   0.48
+Consultas (fórmula Σ|C_r|·n_r) ... 841,428   teoría: 841,428
+Consultas pagadas con caché ...... 420,864   teoría: 420,864
+Rondas: 16   agotado: False
+Configuración elegida: {'rol': 2, 'estrategia': 6, 'formato': 2, 'estilo': 4, 'cierre': 2, 'temperatura': 0.3}
+Precisión estimada 48.00%   precisión real (n=100) 48.00%
+Tiempo total 4.55 s  (evaluador 1.71 s, algoritmo 2.83 s)
+¿Coincide con la teoría? SÍ

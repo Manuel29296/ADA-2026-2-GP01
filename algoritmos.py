@@ -197,13 +197,23 @@ def recocido(cont, inicial=None, iteraciones=200, tau0=0.05, alfa=0.97,
 #  Algoritmo 2 · Successive Halving (+ Variante 1: espacio con temperatura)
 # ──────────────────────────────────────────────────────────────────────────
 
-def successive_halving(cont, candidatos=None, n0=2, semilla=0):
+def successive_halving(cont, candidatos=None, n0=2, semilla=0, redondeo="techo"):
     """Ronda r: evaluar los |C_r| sobrevivientes con n_r = min(n0·2^r, n)
-    instancias y quedarse con la mejor mitad (ceil). Termina con 1.
+    instancias y quedarse con la mejor mitad. Termina con 1.
+
+    redondeo: cuántos pasan a la siguiente ronda.
+      "techo" -> ceil(|C_r|/2)          (el que se usó en la corrida en GPU)
+      "piso"  -> max(1, floor(|C_r|/2)) (el de la guía de la 2.ª entrega:
+                 da 280 376 con 32 768 y 841 428 con 98 304, n0=1, n=100)
 
     Las instancias de la ronda r incluyen las de la ronda r-1 (mismo orden
     fijo), así que con el caché solo se pagan las n_r - n_{r-1} nuevas.
+    Se reportan los dos conteos:
+      consultas            lo que de verdad se pagó (con caché)
+      consultas_sin_reuso  sum_r |C_r|·n_r  (la fórmula de la guía)
     """
+    if redondeo not in ("techo", "piso"):
+        raise ValueError('redondeo debe ser "techo" o "piso"')
     t0 = _inicio(cont)
     if candidatos is None:
         candidatos = espacio(cont)
@@ -221,18 +231,25 @@ def successive_halving(cont, candidatos=None, n0=2, semilla=0):
             puntuados = [(sum(r) / nr, c) for r, (_, c) in zip(res, vivos)]
             # orden estable: ante empate se conserva el orden previo
             puntuados.sort(key=lambda t: -t[0])
-            vivos = puntuados[: math.ceil(len(puntuados) / 2)]
+            if redondeo == "techo":
+                pasan = math.ceil(len(puntuados) / 2)
+            else:
+                pasan = max(1, len(puntuados) // 2)
+            vivos = puntuados[:pasan]
             rondas.append({"ronda": r, "candidatos": len(puntuados), "n_r": nr,
+                           "pasan": pasan, "mejor_ronda": puntuados[0][0],
                            "consultas_ronda": cont.gastado - antes})
             r += 1
     except PresupuestoAgotado:
         agotado = True
     p, mejor = max(vivos, key=lambda t: t[0])
-    return _resultado(cont, t0, mejor, p, agotado, rondas=rondas)
+    sin_reuso = sum(x["candidatos"] * x["n_r"] for x in rondas)
+    return _resultado(cont, t0, mejor, p, agotado, rondas=rondas,
+                      consultas_sin_reuso=sin_reuso, redondeo=redondeo)
 
 
-def costo_sh(C, n0, n=None):
-    """Costo teórico de Successive Halving.
+def costo_sh(C, n0, n=None, redondeo="techo"):
+    """Costo teórico de Successive Halving (mismo redondeo que el algoritmo).
 
     sin_reuso: sum_r |C_r| · n_r            (fórmula del enunciado si n no limita)
     con_reuso: sum_r |C_r| · (n_r - n_{r-1}) (lo que de verdad se paga con caché)
@@ -242,7 +259,8 @@ def costo_sh(C, n0, n=None):
         nr = n0 * 2 ** r if n is None else min(n0 * 2 ** r, n)
         sin += vivos * nr
         con += vivos * (nr - previo)
-        previo, vivos, r = nr, math.ceil(vivos / 2), r + 1
+        pasan = math.ceil(vivos / 2) if redondeo == "techo" else max(1, vivos // 2)
+        previo, vivos, r = nr, pasan, r + 1
     return {"rondas": r, "sin_reuso": sin, "con_reuso": con}
 
 
@@ -309,11 +327,12 @@ def reparto_uniforme(cont, candidatos, m=None, semilla=0):
     return _resultado(cont, t0, mejor, p_mejor, agotado, m=m)
 
 
-def ucb1(cont, candidatos, lote=1, brazos_por_paso=1, semilla=0):
+def ucb1(cont, candidatos, lote=1, brazos_por_paso=1, semilla=0, c=2.0):
     """Bandido multi-brazo: cada candidato es un brazo; "tirar" un brazo es
     evaluarlo en sus siguientes `lote` instancias (recompensa 0/1 cada una).
 
-    Índice UCB1 (Auer et al., 2002):  media_j + sqrt(2 ln t / n_j)
+    Índice UCB1 (Auer et al., 2002):  media_j + sqrt(c · ln t / n_j), c = 2
+    (c es la constante de exploración: más grande = explora más).
     t = instancias evaluadas en total, n_j = instancias evaluadas al brazo j.
     Primero se tira cada brazo una vez; luego siempre el de mayor índice,
     hasta agotar B. Un brazo que ya usó las n instancias no se vuelve a tirar.
@@ -344,7 +363,7 @@ def ucb1(cont, candidatos, lote=1, brazos_por_paso=1, semilla=0):
             if not activos.any():
                 break
             t = tiros.sum()
-            indice = exitos / tiros + np.sqrt(2 * np.log(t) / tiros)
+            indice = exitos / tiros + np.sqrt(c * np.log(t) / tiros)
             indice[~activos] = -np.inf
             b = min(brazos_por_paso, int(activos.sum()))
             elegidos = np.argsort(-indice, kind="stable")[:b]

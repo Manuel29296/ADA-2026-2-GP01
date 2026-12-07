@@ -1,0 +1,325 @@
+{
+ "caso": "sh",
+ "parametros": {
+  "k": 5,
+  "m": 8,
+  "n": 100,
+  "n0": 1,
+  "semilla": 1,
+  "B": null,
+  "temperaturas": null,
+  "redondeo": "piso"
+ },
+ "corridas": [
+  {
+   "temperaturas": [
+    0.0
+   ],
+   "C": 32768,
+   "teoria": {
+    "rondas": 15,
+    "sin_reuso": 280376,
+    "con_reuso": 140288
+   },
+   "precision_real": 0.47,
+   "segundos": 1.0896486230000164,
+   "config": {
+    "rol": 2,
+    "estrategia": 3,
+    "formato": 2,
+    "estilo": 4,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.47,
+   "consultas": 140288,
+   "segundos_evaluador": 0.31918398599987086,
+   "segundos_algoritmo": 0.7704646370001456,
+   "agotado": false,
+   "rondas": [
+    {
+     "ronda": 0,
+     "candidatos": 32768,
+     "n_r": 1,
+     "pasan": 16384,
+     "mejor_ronda": 1.0,
+     "consultas_ronda": 32768
+    },
+    {
+     "ronda": 1,
+     "candidatos": 16384,
+     "n_r": 2,
+     "pasan": 8192,
+     "mejor_ronda": 0.5,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 2,
+     "candidatos": 8192,
+     "n_r": 4,
+     "pasan": 4096,
+     "mejor_ronda": 0.75,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 3,
+     "candidatos": 4096,
+     "n_r": 8,
+     "pasan": 2048,
+     "mejor_ronda": 0.625,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 4,
+     "candidatos": 2048,
+     "n_r": 16,
+     "pasan": 1024,
+     "mejor_ronda": 0.625,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 5,
+     "candidatos": 1024,
+     "n_r": 32,
+     "pasan": 512,
+     "mejor_ronda": 0.53125,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 6,
+     "candidatos": 512,
+     "n_r": 64,
+     "pasan": 256,
+     "mejor_ronda": 0.453125,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 7,
+     "candidatos": 256,
+     "n_r": 100,
+     "pasan": 128,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 9216
+    },
+    {
+     "ronda": 8,
+     "candidatos": 128,
+     "n_r": 100,
+     "pasan": 64,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 9,
+     "candidatos": 64,
+     "n_r": 100,
+     "pasan": 32,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 10,
+     "candidatos": 32,
+     "n_r": 100,
+     "pasan": 16,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 11,
+     "candidatos": 16,
+     "n_r": 100,
+     "pasan": 8,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 12,
+     "candidatos": 8,
+     "n_r": 100,
+     "pasan": 4,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 13,
+     "candidatos": 4,
+     "n_r": 100,
+     "pasan": 2,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 14,
+     "candidatos": 2,
+     "n_r": 100,
+     "pasan": 1,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    }
+   ],
+   "consultas_sin_reuso": 280376,
+   "redondeo": "piso"
+  },
+  {
+   "temperaturas": [
+    0.0,
+    0.3,
+    0.7
+   ],
+   "C": 98304,
+   "teoria": {
+    "rondas": 16,
+    "sin_reuso": 841428,
+    "con_reuso": 420864
+   },
+   "precision_real": 0.48,
+   "segundos": 4.540885521999996,
+   "config": {
+    "rol": 2,
+    "estrategia": 6,
+    "formato": 2,
+    "estilo": 4,
+    "cierre": 2,
+    "temperatura": 0.3
+   },
+   "precision": 0.48,
+   "consultas": 420864,
+   "segundos_evaluador": 1.7112496059999671,
+   "segundos_algoritmo": 2.8296359160000293,
+   "agotado": false,
+   "rondas": [
+    {
+     "ronda": 0,
+     "candidatos": 98304,
+     "n_r": 1,
+     "pasan": 49152,
+     "mejor_ronda": 1.0,
+     "consultas_ronda": 98304
+    },
+    {
+     "ronda": 1,
+     "candidatos": 49152,
+     "n_r": 2,
+     "pasan": 24576,
+     "mejor_ronda": 1.0,
+     "consultas_ronda": 49152
+    },
+    {
+     "ronda": 2,
+     "candidatos": 24576,
+     "n_r": 4,
+     "pasan": 12288,
+     "mejor_ronda": 1.0,
+     "consultas_ronda": 49152
+    },
+    {
+     "ronda": 3,
+     "candidatos": 12288,
+     "n_r": 8,
+     "pasan": 6144,
+     "mejor_ronda": 0.75,
+     "consultas_ronda": 49152
+    },
+    {
+     "ronda": 4,
+     "candidatos": 6144,
+     "n_r": 16,
+     "pasan": 3072,
+     "mejor_ronda": 0.6875,
+     "consultas_ronda": 49152
+    },
+    {
+     "ronda": 5,
+     "candidatos": 3072,
+     "n_r": 32,
+     "pasan": 1536,
+     "mejor_ronda": 0.5625,
+     "consultas_ronda": 49152
+    },
+    {
+     "ronda": 6,
+     "candidatos": 1536,
+     "n_r": 64,
+     "pasan": 768,
+     "mejor_ronda": 0.46875,
+     "consultas_ronda": 49152
+    },
+    {
+     "ronda": 7,
+     "candidatos": 768,
+     "n_r": 100,
+     "pasan": 384,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 27648
+    },
+    {
+     "ronda": 8,
+     "candidatos": 384,
+     "n_r": 100,
+     "pasan": 192,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 9,
+     "candidatos": 192,
+     "n_r": 100,
+     "pasan": 96,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 10,
+     "candidatos": 96,
+     "n_r": 100,
+     "pasan": 48,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 11,
+     "candidatos": 48,
+     "n_r": 100,
+     "pasan": 24,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 12,
+     "candidatos": 24,
+     "n_r": 100,
+     "pasan": 12,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 13,
+     "candidatos": 12,
+     "n_r": 100,
+     "pasan": 6,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 14,
+     "candidatos": 6,
+     "n_r": 100,
+     "pasan": 3,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 15,
+     "candidatos": 3,
+     "n_r": 100,
+     "pasan": 1,
+     "mejor_ronda": 0.48,
+     "consultas_ronda": 0
+    }
+   ],
+   "consultas_sin_reuso": 841428,
+   "redondeo": "piso"
+  }
+ ]
+}

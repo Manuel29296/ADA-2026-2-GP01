@@ -1,0 +1,21 @@
+========================================================================
+Proyecto Oráculo · G01 · control 'recocido'
+Fecha: 2026-12-06 20:38:07   Python 3.13.18
+Comando: python controles_G01.py recocido
+Parámetros: {"k": 5, "m": 8, "n": 100, "semilla": 0, "B": null, "temperaturas": null, "repeticiones": 10, "iteraciones": 40, "tau0": 0.05, "alfa": 0.97}
+========================================================================
+ sem  óptimo  recoc.   BT+RC  hojas BT  hojas BT+RC  nodos BT  nodos BT+RC  cons. RC    seg
+   0    0.81    0.75    0.81         4            1       872          751      4000   0.35
+   1    0.50    0.48    0.50         7            2      1460         1399      3600   0.57
+   2    0.65    0.51    0.65         5            4       894          888      3800   0.37
+   3    0.69    0.59    0.69         7            5      1167         1151      4000   0.46
+   4    0.57    0.48    0.57         9            4      1233         1190      3400   0.48
+   5    0.70    0.61    0.70         9            4      1386         1381      3400   0.55
+   6    0.69    0.56    0.69         6            4      1184         1182      4000   0.47
+   7    0.72    0.50    0.72         1            1       190          190      3900   0.08
+   8    0.59    0.59    0.59         2            0      3754         2699      3800   1.22
+   9    0.65    0.46    0.65         4            4      1897         1897      3800   0.75
+
+BT+RC da el mismo óptimo que BT solo: 10/10
+El recocido solo llega al óptimo: 1/10   brecha media 0.104
+Hojas medias: BT 5.4  BT+RC 2.9

@@ -1,0 +1,19 @@
+========================================================================
+Proyecto Oráculo · G01 · control 'ucb1'
+Fecha: 2026-12-06 20:38:12   Python 3.13.18
+Comando: python controles_G01.py ucb1
+Parámetros: {"k": 5, "m": 8, "n": 100, "semilla": 0, "temperaturas": null, "repeticiones": 100, "K": 200, "B_lista": null, "c": 2.0, "lote": 1, "brazos_por_paso": 1}
+========================================================================
+  ... 25 repeticiones
+  ... 50 repeticiones
+  ... 75 repeticiones
+  ... 100 repeticiones
+
+K = 200 candidatos, 100 repeticiones, c = 2.0
+      B   B/K  arrep. unif.  arrep. UCB1  UCB1 mejor  empate  seg unif.  seg UCB1
+    400     2        16.81%       15.91%          19      69     0.0031    0.0088
+    800     4        15.16%       13.17%          31      48     0.0039    0.0211
+   1600     8        12.04%        9.82%          38      44     0.0057    0.0466
+   3200    16         8.07%        5.82%          39      45     0.0092    0.0970
+   6400    32         4.60%        1.84%          42      46     0.0162    0.2003
+Ninguna corrida pasó de B (verificado con assert).

@@ -45,10 +45,28 @@ La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sob
 | `figuras/`, `resultados_experimentos/` | Gráficas y tablas de los experimentos |
 | `registro_busqueda.csv` | Bitácora del algoritmo 3 |
 | `utilidades.py` | Validación de las entregas y lectura de datos de prueba |
-| `tests/` | 36 pruebas sin GPU |
+| `controles_G01.py` | **Casos de control** de la segunda entrega por línea de comandos, con historial en `resultados_controles/` |
+| `tests/` | 40 pruebas sin GPU |
 | `docs/MANUAL_TECNICO.md` | Manual técnico |
 | `docs/` | Informes de la primera entrega y de la entrega final (`Informe_Final_G01.pdf`) |
 | `oraculo.py`, `ayudas.py`, `datos_visibles.json`, `proyecto_oraculo.ipynb` | Archivos del curso, sin modificar |
+
+## Casos de control (sin GPU, semilla fija)
+
+`controles_G01.py` corre cada control con el oráculo sintético y guarda en `resultados_controles/` un `.json` (parámetros, resultado, tiempos y traza) y un `.log` (el historial que sale en pantalla). Solo necesita `numpy` (`pip install numpy`).
+
+| Variante | Comando | Resultado esperado | Tiempo aprox. |
+|---|---|---|---|
+| Successive Halving, 32 768 configuraciones (T = 0.0) | `python controles_G01.py sh --temperaturas 0.0` | **280 376** consultas (Σ\|Cᵣ\|·nᵣ), 15 rondas | 1 s |
+| Successive Halving + temperatura, 98 304 configuraciones | `python controles_G01.py sh --temperaturas 0.0 0.3 0.7` | **841 428** consultas, 16 rondas | 5 s |
+| Los dos anteriores | `python controles_G01.py sh` | 280 376 y 841 428 | 6 s |
+| Backtracking + recocido simulado | `python controles_G01.py recocido` | BT+RC = óptimo en 10/10 semillas; hojas medias 5,4 → 2,9 | 6 s |
+| Uniforme vs. UCB1 (5 valores de B, 100 repeticiones) | `python controles_G01.py ucb1` | UCB1 con menor arrepentimiento medio en todos los B | 50 s |
+| Todo | `python controles_G01.py todos` | lo anterior | 1 min |
+
+Successive Halving se queda con la mejor mitad con piso, `max(1, ⌊|Cᵣ|/2⌋)`, como en la guía (`--redondeo techo` usa ⌈|Cᵣ|/2⌉, el redondeo de la corrida en GPU). El programa reporta las dos cuentas: Σ|Cᵣ|·nᵣ (la de la guía) y las consultas que de verdad se pagan con el caché, Σ|Cᵣ|·(nᵣ − nᵣ₋₁).
+
+**Cambiar parámetros** (no hace falta editar el código): `--n0`, `--n`, `--m`, `--k`, `--semilla`, `--temperaturas`, `--redondeo`, `--B`, `--iteraciones`, `--tau0`, `--alfa`, `--K`, `--c`, `--lote`, `--brazos-por-paso`, `--repeticiones`. También se pueden pasar en un JSON: `python controles_G01.py sh --parametros datos.json`. `python controles_G01.py -h` muestra la ayuda.
 
 ## Cómo ejecutar
 
@@ -69,7 +87,7 @@ jupyter nbconvert --to notebook --execute experimentos_G01.ipynb
 python -m pytest -q tests
 ```
 
-Resultado esperado: `36 passed`.
+Resultado esperado: `40 passed`.
 
 ## Versiones
 
