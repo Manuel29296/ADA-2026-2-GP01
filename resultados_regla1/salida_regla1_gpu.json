@@ -1,0 +1,52 @@
+{
+ "config": {
+  "rol": 6,
+  "estrategia": 2,
+  "formato": 0,
+  "estilo": 6,
+  "cierre": 3,
+  "temperatura": 0.0
+ },
+ "precision": 0.2,
+ "regla1": {
+  "ganadora_sh": {
+   "rol": 0,
+   "estrategia": 2,
+   "formato": 0,
+   "estilo": 6,
+   "cierre": 3,
+   "temperatura": 0.0
+  },
+  "termino_por_tope": true,
+  "precision_ganadora_sh": 0.18,
+  "pasos": [
+   {
+    "paso": 0,
+    "config": {
+     "rol": 0,
+     "estrategia": 2,
+     "formato": 0,
+     "estilo": 6,
+     "cierre": 3,
+     "temperatura": 0.0
+    },
+    "precision": 0.18,
+    "cambio": null
+   },
+   {
+    "paso": 1,
+    "config": {
+     "rol": 6,
+     "estrategia": 2,
+     "formato": 0,
+     "estilo": 6,
+     "cierre": 3,
+     "temperatura": 0.0
+    },
+    "precision": 0.2,
+    "cambio": "rol: 0 -> 6"
+   }
+  ]
+ },
+ "consultas": 1982
+}
