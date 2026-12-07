@@ -134,6 +134,37 @@ def caso_sh(p):
 
 
 # ──────────────────────────────────────────────────────────────────────────
+#  Caso 1b · Búsqueda local por coordenadas (Algoritmo 3), con o sin Regla 1
+# ──────────────────────────────────────────────────────────────────────────
+
+def caso_local(p):
+    log = Registro("local")
+    encabezado(log, "local", p)
+    temps = tuple(p["temperaturas"]) if p["temperaturas"] else (0.0,)
+    ev = OraculoSintetico(k=p["k"], m=p["m"], n=p["n"], temperaturas=temps, semilla=p["semilla"])
+    ranuras = Contador(ev).ranuras
+    inicial = {r: 0 for r in ranuras}
+    inicial["temperatura"] = temps[0]
+    log(f"Espacio: {p['m']}^{p['k']} x {len(temps)} = {p['m'] ** p['k'] * len(temps):,} configuraciones")
+    log(f"Inicial: {inicial}")
+    salidas = []
+    for r1 in ([False, True] if p["regla1"] else [False]):
+        cont = Contador(ev)
+        t = time.perf_counter()
+        r = A.coordenadas(cont, inicial, max_pasadas=p["pasadas"], regla1=r1)
+        seg = time.perf_counter() - t
+        log(f"\n[{'Con Regla 1' if r1 else 'Sin Regla 1'}] pasadas: {r['pasadas']}")
+        for x in r.get("regla1", []):
+            log(f"  Regla 1 tras la pasada {x['pasada']}: {x['cambio']}  "
+                f"{x['antes']:.2%} -> {x['despues']:.2%}")
+        log(f"Configuración elegida: {r['config']}")
+        log(f"Precisión sobre las {p['n']} instancias: {r['precision']:.2%}   "
+            f"consultas: {r['consultas']:,}   tiempo: {seg:.2f} s")
+        salidas.append({"regla1": r1, **r})
+    log.guardar({"caso": "local", "parametros": p, "corridas": salidas})
+
+
+# ──────────────────────────────────────────────────────────────────────────
 #  Caso 2 · Backtracking + recocido simulado
 # ──────────────────────────────────────────────────────────────────────────
 
@@ -237,6 +268,8 @@ def caso_ucb1(p):
 DEFAULTS = {
     "sh":       {"k": 5, "m": 8, "n": 100, "n0": 1, "semilla": 1, "B": None,
                  "temperaturas": None, "redondeo": "piso", "regla1": False},
+    "local":    {"k": 5, "m": 8, "n": 100, "semilla": 1, "temperaturas": None,
+                 "pasadas": 1, "regla1": False},
     "recocido": {"k": 5, "m": 8, "n": 100, "semilla": 0, "B": None, "temperaturas": None,
                  "repeticiones": 10, "iteraciones": 40, "tau0": 0.05, "alfa": 0.97},
     "ucb1":     {"k": 5, "m": 8, "n": 100, "semilla": 0, "temperaturas": None,
@@ -248,18 +281,19 @@ DEFAULTS = {
 def parsear():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("caso", choices=["sh", "recocido", "ucb1", "todos"])
+    ap.add_argument("caso", choices=["sh", "local", "recocido", "ucb1", "todos"])
     ap.add_argument("--parametros", help="JSON con valores para las opciones")
     ap.add_argument("--k", type=int, help="ranuras (5)")
     ap.add_argument("--m", type=int, help="opciones por ranura (8)")
     ap.add_argument("--n", type=int, help="instancias (100)")
     ap.add_argument("--n0", type=int, help="SH: instancias de la ronda 0 (1)")
     ap.add_argument("--regla1", action="store_true", default=None,
-                    help="SH: mejora local de una ranura sobre la ganadora (Regla 1)")
+                    help="sh / local: aplicar la Regla 1")
     ap.add_argument("--redondeo", choices=["piso", "techo"], help="SH: cuántos pasan (piso)")
     ap.add_argument("--semilla", type=int, help="semilla (o primera semilla)")
     ap.add_argument("--temperaturas", type=float, nargs="+",
                     help="temperaturas del espacio, p. ej. 0.0 0.3 0.7")
+    ap.add_argument("--pasadas", type=int, help="local: pasadas de coordenadas (1)")
     ap.add_argument("--repeticiones", type=int, help="recocido / ucb1: semillas a correr")
     ap.add_argument("--iteraciones", type=int, help="recocido: iteraciones (40)")
     ap.add_argument("--tau0", type=float, help="recocido: temperatura inicial (0.05)")
@@ -298,7 +332,7 @@ def main():
             desde_json = json.load(f)
         desde_json = desde_json.get("parametros", desde_json)
     casos = ["sh", "recocido", "ucb1"] if args.caso == "todos" else [args.caso]
-    funcion = {"sh": caso_sh, "recocido": caso_recocido, "ucb1": caso_ucb1}
+    funcion = {"sh": caso_sh, "local": caso_local, "recocido": caso_recocido, "ucb1": caso_ucb1}
     for caso in casos:
         funcion[caso](armar(caso, args, desde_json))
 

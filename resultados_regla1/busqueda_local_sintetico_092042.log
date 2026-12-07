@@ -1,0 +1,17 @@
+========================================================================
+Proyecto Oráculo · G01 · control 'local'
+Fecha: 2026-12-07 09:20:42   Python 3.13.18
+Comando: python controles_G01.py local --regla1
+Parámetros: {"k": 5, "m": 8, "n": 100, "semilla": 1, "temperaturas": null, "pasadas": 1, "regla1": true}
+========================================================================
+Espacio: 8^5 x 1 = 32,768 configuraciones
+Inicial: {'rol': 0, 'estrategia': 0, 'formato': 0, 'estilo': 0, 'cierre': 0, 'temperatura': 0.0}
+
+[Sin Regla 1] pasadas: 1
+Configuración elegida: {'rol': 6, 'estrategia': 3, 'formato': 0, 'estilo': 4, 'cierre': 0, 'temperatura': 0.0}
+Precisión sobre las 100 instancias: 41.00%   consultas: 3,600   tiempo: 0.00 s
+
+[Con Regla 1] pasadas: 1
+  Regla 1 tras la pasada 1: estrategia: 3 -> 5  41.00% -> 47.00%
+Configuración elegida: {'rol': 6, 'estrategia': 5, 'formato': 0, 'estilo': 4, 'cierre': 0, 'temperatura': 0.0}
+Precisión sobre las 100 instancias: 47.00%   consultas: 5,700   tiempo: 0.00 s

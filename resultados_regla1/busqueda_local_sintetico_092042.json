@@ -1,0 +1,57 @@
+{
+ "caso": "local",
+ "parametros": {
+  "k": 5,
+  "m": 8,
+  "n": 100,
+  "semilla": 1,
+  "temperaturas": null,
+  "pasadas": 1,
+  "regla1": true
+ },
+ "corridas": [
+  {
+   "regla1": false,
+   "config": {
+    "rol": 6,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 4,
+    "cierre": 0,
+    "temperatura": 0.0
+   },
+   "precision": 0.41,
+   "consultas": 3600,
+   "segundos": 0.002725106999996285,
+   "segundos_evaluador": 0.001132492000010643,
+   "segundos_algoritmo": 0.001592614999985642,
+   "agotado": false,
+   "pasadas": 1
+  },
+  {
+   "regla1": [
+    {
+     "pasada": 1,
+     "cambio": "estrategia: 3 -> 5",
+     "antes": 0.41,
+     "despues": 0.47
+    }
+   ],
+   "config": {
+    "rol": 6,
+    "estrategia": 5,
+    "formato": 0,
+    "estilo": 4,
+    "cierre": 0,
+    "temperatura": 0.0
+   },
+   "precision": 0.47,
+   "consultas": 5700,
+   "segundos": 0.004444459999994876,
+   "segundos_evaluador": 0.0018611540000037508,
+   "segundos_algoritmo": 0.0025833059999911256,
+   "agotado": false,
+   "pasadas": 1
+  }
+ ]
+}

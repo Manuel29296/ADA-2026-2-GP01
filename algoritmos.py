@@ -324,20 +324,29 @@ def costo_sh(C, n0, n=None, redondeo="techo"):
 #  Algoritmo 3 · Búsqueda local por coordenadas (primera entrega)
 # ──────────────────────────────────────────────────────────────────────────
 
-def coordenadas(cont, inicial, max_pasadas=3, n_eval=None):
+def coordenadas(cont, inicial, max_pasadas=3, n_eval=None, regla1=False,
+                limite_segundos=None):
     """Fija todas las dimensiones menos una, prueba todos sus valores y se
     queda con el mejor; pasa a la siguiente. Para cuando una pasada completa
     no cambia nada (óptimo local) o al llegar a max_pasadas.
     Costo por pasada: sum_i k_i · n_eval consultas (menos lo ya cacheado).
+
+    regla1 (sustentación individual, Regla 1 de búsqueda local): al terminar
+    cada pasada se prueba un índice nuevo en CUALQUIER ranura (no solo en la
+    del turno), partiendo de la configuración con la que quedó la pasada; si
+    la precisión sube, se acepta el mejor de esos cambios. Ver `_regla1_pasada`.
+    limite_segundos: tope de tiempo (útil con la GPU); al pasarlo se devuelve
+    lo mejor que se tenga.
     """
     t0 = _inicio(cont)
+    tope = None if limite_segundos is None else time.perf_counter() + limite_segundos
     inst = cont.instancias[:n_eval] if n_eval else cont.instancias
     dims = list(cont.ranuras) + (["temperatura"] if len(cont.temperaturas) > 1 else [])
     valores = {r: list(cont.opciones[r]) for r in cont.ranuras}
     valores["temperatura"] = list(cont.temperaturas)
     actual = dict(inicial)
     actual.setdefault("temperatura", cont.temperaturas[0])
-    pasadas, agotado = 0, False
+    pasadas, agotado, cambios_regla1 = 0, False, []
     try:
         p_act = cont.precision(actual, inst)
         for _ in range(max_pasadas):
@@ -345,17 +354,44 @@ def coordenadas(cont, inicial, max_pasadas=3, n_eval=None):
             cambio = False
             for d in dims:
                 for v in valores[d]:
+                    if tope is not None and time.perf_counter() > tope:
+                        raise PresupuestoAgotado("límite de tiempo")
                     prueba = dict(actual, **{d: v})
                     p = cont.precision(prueba, inst)
                     if p > p_act:
                         actual, p_act, cambio = prueba, p, True
+            if regla1:
+                nuevo = _regla1_pasada(cont, actual, p_act, dims, valores, inst, tope)
+                if nuevo is not None:
+                    d, v, p = nuevo
+                    cambios_regla1.append({"pasada": pasadas, "cambio": f"{d}: {actual[d]} -> {v}",
+                                           "antes": p_act, "despues": p})
+                    actual, p_act, cambio = dict(actual, **{d: v}), p, True
             if not cambio:
                 break
     except PresupuestoAgotado:
         agotado = True
         if "p_act" not in locals():
             return _resultado(cont, t0, None, 0.0, True, pasadas=0)
-    return _resultado(cont, t0, actual, p_act, agotado, pasadas=pasadas)
+    extra = {"regla1": cambios_regla1} if regla1 else {}
+    return _resultado(cont, t0, actual, p_act, agotado, pasadas=pasadas, **extra)
+
+
+def _regla1_pasada(cont, actual, p_act, dims, valores, inst, tope=None):
+    """Regla 1 (búsqueda local): con la configuración que dejó la pasada,
+    prueba un índice nuevo en cualquier ranura (no solo la del turno).
+    Devuelve (ranura, valor, precision) del cambio que más sube, o None."""
+    mejor = None
+    for d in dims:
+        for v in valores[d]:
+            if v == actual[d]:
+                continue
+            if tope is not None and time.perf_counter() > tope:
+                raise PresupuestoAgotado("límite de tiempo")
+            p = cont.precision(dict(actual, **{d: v}), inst)
+            if p > p_act and (mejor is None or p > mejor[2]):
+                mejor = (d, v, p)
+    return mejor
 
 
 # ──────────────────────────────────────────────────────────────────────────

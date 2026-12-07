@@ -183,3 +183,12 @@ def test_regla1_no_empeora_y_termina_en_optimo_local():
         for ranura in cont.ranuras:          # ninguna vecina de una ranura sube
             for v in cont.opciones[ranura]:
                 assert cont.precision(dict(r["config"], **{ranura: v})) <= r["precision"]
+
+
+def test_regla1_busqueda_local_no_empeora():
+    for s in range(5):
+        ev = OraculoSintetico(k=4, m=5, n=60, semilla=s)
+        ini = {r: 0 for r in Contador(ev).ranuras}
+        a = A.coordenadas(Contador(ev), ini, max_pasadas=1)
+        b = A.coordenadas(Contador(ev), ini, max_pasadas=1, regla1=True)
+        assert b["precision"] >= a["precision"]
