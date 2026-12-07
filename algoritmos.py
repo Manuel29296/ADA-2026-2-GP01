@@ -197,7 +197,8 @@ def recocido(cont, inicial=None, iteraciones=200, tau0=0.05, alfa=0.97,
 #  Algoritmo 2 · Successive Halving (+ Variante 1: espacio con temperatura)
 # ──────────────────────────────────────────────────────────────────────────
 
-def successive_halving(cont, candidatos=None, n0=2, semilla=0, redondeo="techo"):
+def successive_halving(cont, candidatos=None, n0=2, semilla=0, redondeo="techo",
+                       regla1=False, limite_segundos=None):
     """Ronda r: evaluar los |C_r| sobrevivientes con n_r = min(n0·2^r, n)
     instancias y quedarse con la mejor mitad. Termina con 1.
 
@@ -211,6 +212,11 @@ def successive_halving(cont, candidatos=None, n0=2, semilla=0, redondeo="techo")
     Se reportan los dos conteos:
       consultas            lo que de verdad se pagó (con caché)
       consultas_sin_reuso  sum_r |C_r|·n_r  (la fórmula de la guía)
+
+    regla1 (sustentación individual, Regla 1): al salir de la última ronda se
+    prueba cambiar el índice de UNA sola ranura de la ganadora; si la
+    precisión sobre todas las instancias (las 100) sube, se acepta, y se
+    sigue hasta que ningún cambio suba. Ver `_mejora_una_ranura`.
     """
     if redondeo not in ("techo", "piso"):
         raise ValueError('redondeo debe ser "techo" o "piso"')
@@ -244,8 +250,58 @@ def successive_halving(cont, candidatos=None, n0=2, semilla=0, redondeo="techo")
         agotado = True
     p, mejor = max(vivos, key=lambda t: t[0])
     sin_reuso = sum(x["candidatos"] * x["n_r"] for x in rondas)
+    extra = {}
+    if regla1 and not agotado:
+        ganadora_sh = dict(mejor)
+        mejor, p, pasos, agotado = _mejora_una_ranura(cont, mejor, limite_segundos)
+        extra = {"regla1": {"ganadora_sh": ganadora_sh, "termino_por_tope": agotado,
+                            "precision_ganadora_sh": pasos[0]["precision"] if pasos else p,
+                            "pasos": pasos}}
     return _resultado(cont, t0, mejor, p, agotado, rondas=rondas,
-                      consultas_sin_reuso=sin_reuso, redondeo=redondeo)
+                      consultas_sin_reuso=sin_reuso, redondeo=redondeo, **extra)
+
+
+def _mejora_una_ranura(cont, config, limite_segundos=None):
+    """Regla 1: mejora local sobre la ganadora, una ranura a la vez.
+
+    Con todas las instancias de búsqueda (las 100): para cada ranura y cada
+    índice distinto del actual, se arma la vecina que cambia SOLO esa ranura.
+    Si su precisión es mayor, se acepta y se vuelve a empezar desde ella.
+    Termina cuando ninguna vecina sube (óptimo local), se acaba B o se pasa
+    `limite_segundos` (útil con la GPU: cada vecina nueva son 100 respuestas).
+    Devuelve (config, precision, pasos, agotado).
+    """
+    tope = None if limite_segundos is None else time.perf_counter() + limite_segundos
+    actual = dict(config)
+    agotado = False
+    try:
+        p_act = cont.precision(actual)
+    except PresupuestoAgotado:
+        return actual, 0.0, [], True
+    pasos = [{"paso": 0, "config": dict(actual), "precision": p_act, "cambio": None}]
+    mejoro = True
+    try:
+        while mejoro:
+            mejoro = False
+            for ranura in cont.ranuras:
+                for valor in cont.opciones[ranura]:
+                    if valor == actual[ranura]:
+                        continue
+                    if tope is not None and time.perf_counter() > tope:
+                        raise PresupuestoAgotado("límite de tiempo")
+                    vecina = dict(actual, **{ranura: valor})
+                    p = cont.precision(vecina)
+                    if p > p_act:
+                        cambio = f"{ranura}: {actual[ranura]} -> {valor}"
+                        actual, p_act, mejoro = vecina, p, True
+                        pasos.append({"paso": len(pasos), "config": dict(actual),
+                                      "precision": p_act, "cambio": cambio})
+                        break
+                if mejoro:
+                    break
+    except PresupuestoAgotado:
+        agotado = True
+    return actual, p_act, pasos, agotado
 
 
 def costo_sh(C, n0, n=None, redondeo="techo"):

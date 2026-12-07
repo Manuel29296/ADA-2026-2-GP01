@@ -170,3 +170,16 @@ def test_ucb1_constante_c_respeta_B():
     for c in (0.5, 2.0, 8.0):
         r = A.ucb1(Contador(ev, 300), cand, c=c)
         assert r["consultas"] <= 300
+
+
+def test_regla1_no_empeora_y_termina_en_optimo_local():
+    for s in range(5):
+        ev = OraculoSintetico(k=4, m=5, n=60, semilla=s)
+        base = A.successive_halving(Contador(ev), n0=1, redondeo="piso")
+        cont = Contador(ev)
+        r = A.successive_halving(cont, n0=1, redondeo="piso", regla1=True)
+        assert r["config"] == r["regla1"]["pasos"][-1]["config"]
+        assert r["precision"] >= cont.precision(base["config"])
+        for ranura in cont.ranuras:          # ninguna vecina de una ranura sube
+            for v in cont.opciones[ranura]:
+                assert cont.precision(dict(r["config"], **{ranura: v})) <= r["precision"]

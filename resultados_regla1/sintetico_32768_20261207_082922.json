@@ -1,0 +1,221 @@
+{
+ "caso": "sh",
+ "parametros": {
+  "k": 5,
+  "m": 8,
+  "n": 100,
+  "n0": 1,
+  "semilla": 1,
+  "B": null,
+  "temperaturas": [
+   0.0
+  ],
+  "redondeo": "piso",
+  "regla1": true
+ },
+ "corridas": [
+  {
+   "temperaturas": [
+    0.0
+   ],
+   "C": 32768,
+   "teoria": {
+    "rondas": 15,
+    "sin_reuso": 280376,
+    "con_reuso": 140288
+   },
+   "precision_real": 0.49,
+   "segundos": 1.5258101560000057,
+   "config": {
+    "rol": 5,
+    "estrategia": 3,
+    "formato": 0,
+    "estilo": 4,
+    "cierre": 2,
+    "temperatura": 0.0
+   },
+   "precision": 0.49,
+   "consultas": 144103,
+   "segundos_evaluador": 0.4512650590001215,
+   "segundos_algoritmo": 1.0745450969998842,
+   "agotado": false,
+   "rondas": [
+    {
+     "ronda": 0,
+     "candidatos": 32768,
+     "n_r": 1,
+     "pasan": 16384,
+     "mejor_ronda": 1.0,
+     "consultas_ronda": 32768
+    },
+    {
+     "ronda": 1,
+     "candidatos": 16384,
+     "n_r": 2,
+     "pasan": 8192,
+     "mejor_ronda": 0.5,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 2,
+     "candidatos": 8192,
+     "n_r": 4,
+     "pasan": 4096,
+     "mejor_ronda": 0.75,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 3,
+     "candidatos": 4096,
+     "n_r": 8,
+     "pasan": 2048,
+     "mejor_ronda": 0.625,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 4,
+     "candidatos": 2048,
+     "n_r": 16,
+     "pasan": 1024,
+     "mejor_ronda": 0.625,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 5,
+     "candidatos": 1024,
+     "n_r": 32,
+     "pasan": 512,
+     "mejor_ronda": 0.53125,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 6,
+     "candidatos": 512,
+     "n_r": 64,
+     "pasan": 256,
+     "mejor_ronda": 0.453125,
+     "consultas_ronda": 16384
+    },
+    {
+     "ronda": 7,
+     "candidatos": 256,
+     "n_r": 100,
+     "pasan": 128,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 9216
+    },
+    {
+     "ronda": 8,
+     "candidatos": 128,
+     "n_r": 100,
+     "pasan": 64,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 9,
+     "candidatos": 64,
+     "n_r": 100,
+     "pasan": 32,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 10,
+     "candidatos": 32,
+     "n_r": 100,
+     "pasan": 16,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 11,
+     "candidatos": 16,
+     "n_r": 100,
+     "pasan": 8,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 12,
+     "candidatos": 8,
+     "n_r": 100,
+     "pasan": 4,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 13,
+     "candidatos": 4,
+     "n_r": 100,
+     "pasan": 2,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    },
+    {
+     "ronda": 14,
+     "candidatos": 2,
+     "n_r": 100,
+     "pasan": 1,
+     "mejor_ronda": 0.47,
+     "consultas_ronda": 0
+    }
+   ],
+   "consultas_sin_reuso": 280376,
+   "redondeo": "piso",
+   "regla1": {
+    "ganadora_sh": {
+     "rol": 2,
+     "estrategia": 3,
+     "formato": 2,
+     "estilo": 4,
+     "cierre": 2,
+     "temperatura": 0.0
+    },
+    "termino_por_tope": false,
+    "precision_ganadora_sh": 0.47,
+    "pasos": [
+     {
+      "paso": 0,
+      "config": {
+       "rol": 2,
+       "estrategia": 3,
+       "formato": 2,
+       "estilo": 4,
+       "cierre": 2,
+       "temperatura": 0.0
+      },
+      "precision": 0.47,
+      "cambio": null
+     },
+     {
+      "paso": 1,
+      "config": {
+       "rol": 2,
+       "estrategia": 3,
+       "formato": 0,
+       "estilo": 4,
+       "cierre": 2,
+       "temperatura": 0.0
+      },
+      "precision": 0.48,
+      "cambio": "formato: 2 -> 0"
+     },
+     {
+      "paso": 2,
+      "config": {
+       "rol": 5,
+       "estrategia": 3,
+       "formato": 0,
+       "estilo": 4,
+       "cierre": 2,
+       "temperatura": 0.0
+      },
+      "precision": 0.49,
+      "cambio": "rol: 2 -> 5"
+     }
+    ]
+   }
+  }
+ ]
+}

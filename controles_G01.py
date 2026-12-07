@@ -103,7 +103,7 @@ def caso_sh(p):
             f"{list(temps)} = {C:,} configuraciones ---")
         t = time.perf_counter()
         r = A.successive_halving(cont, n0=p["n0"], semilla=p["semilla"],
-                                 redondeo=p["redondeo"])
+                                 redondeo=p["redondeo"], regla1=p["regla1"])
         seg = time.perf_counter() - t
         log(f"{'ronda':>5} {'|C_r|':>8} {'n_r':>5} {'pasan':>7} "
             f"{'|C_r|·n_r':>11} {'pagadas':>9} {'mejor':>6}")
@@ -111,6 +111,10 @@ def caso_sh(p):
             log(f"{x['ronda']:>5} {x['candidatos']:>8,} {x['n_r']:>5} {x['pasan']:>7,} "
                 f"{x['candidatos'] * x['n_r']:>11,} {x['consultas_ronda']:>9,} "
                 f"{x['mejor_ronda']:>6.2f}")
+        if "regla1" in r:
+            log("Regla 1 (cambiar una ranura de la ganadora mientras suba la precisión):")
+            for x in r["regla1"]["pasos"]:
+                log(f"  paso {x['paso']}: {x['cambio'] or 'ganadora de SH'} -> {x['precision']:.2%}")
         real = A.precision_real(ev, r["config"])
         log(f"Consultas (fórmula Σ|C_r|·n_r) ... {r['consultas_sin_reuso']:,}"
             f"   teoría: {teoria['sin_reuso']:,}")
@@ -232,7 +236,7 @@ def caso_ucb1(p):
 
 DEFAULTS = {
     "sh":       {"k": 5, "m": 8, "n": 100, "n0": 1, "semilla": 1, "B": None,
-                 "temperaturas": None, "redondeo": "piso"},
+                 "temperaturas": None, "redondeo": "piso", "regla1": False},
     "recocido": {"k": 5, "m": 8, "n": 100, "semilla": 0, "B": None, "temperaturas": None,
                  "repeticiones": 10, "iteraciones": 40, "tau0": 0.05, "alfa": 0.97},
     "ucb1":     {"k": 5, "m": 8, "n": 100, "semilla": 0, "temperaturas": None,
@@ -250,6 +254,8 @@ def parsear():
     ap.add_argument("--m", type=int, help="opciones por ranura (8)")
     ap.add_argument("--n", type=int, help="instancias (100)")
     ap.add_argument("--n0", type=int, help="SH: instancias de la ronda 0 (1)")
+    ap.add_argument("--regla1", action="store_true", default=None,
+                    help="SH: mejora local de una ranura sobre la ganadora (Regla 1)")
     ap.add_argument("--redondeo", choices=["piso", "techo"], help="SH: cuántos pasan (piso)")
     ap.add_argument("--semilla", type=int, help="semilla (o primera semilla)")
     ap.add_argument("--temperaturas", type=float, nargs="+",
