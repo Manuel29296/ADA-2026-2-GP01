@@ -45,6 +45,7 @@ La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sob
 | `figuras/`, `resultados_experimentos/` | Gráficas y tablas de los experimentos |
 | `registro_busqueda.csv` | Bitácora del algoritmo 3 |
 | `utilidades.py` | Validación de las entregas y lectura de datos de prueba |
+| `controles_G01.ipynb` | Los mismos controles en **Colab, sin GPU** (CPU basta), con celda para el cambio pedido y descarga del historial |
 | `controles_G01.py` | **Casos de control** de la segunda entrega por línea de comandos, con historial en `resultados_controles/` |
 | `tests/` | 40 pruebas sin GPU |
 | `docs/MANUAL_TECNICO.md` | Manual técnico |
@@ -53,7 +54,7 @@ La nota de cada configuración la da la profesora con `evaluacion_G01.ipynb` sob
 
 ## Casos de control (sin GPU, semilla fija)
 
-`controles_G01.py` corre cada control con el oráculo sintético y guarda en `resultados_controles/` un `.json` (parámetros, resultado, tiempos y traza) y un `.log` (el historial que sale en pantalla). Solo necesita `numpy` (`pip install numpy`).
+`controles_G01.py` corre cada control con el oráculo sintético y guarda en `resultados_controles/` un `.json` (parámetros, resultado, tiempos y traza) y un `.log` (el historial que sale en pantalla). Solo necesita `numpy` (`pip install numpy`). En Colab: abrir `controles_G01.ipynb` con entorno CPU y *Ejecutar todo*.
 
 | Variante | Comando | Resultado esperado | Tiempo aprox. |
 |---|---|---|---|
