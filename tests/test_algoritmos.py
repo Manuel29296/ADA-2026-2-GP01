@@ -147,3 +147,26 @@ def test_exitos_lote_igual_a_exitos():
     pares = [(cfg, ev.instancias[:7]) for cfg in ev.espacio()[:5]]
     assert c1.exitos_lote(pares) == [c2.exitos(c, i) for c, i in pares]
     assert c1.gastado == c2.gastado == 35
+
+
+def test_controles_de_la_guia_successive_halving():
+    """Controles de la guía (n0 = 1, n = 100, la mejor mitad con piso)."""
+    assert A.costo_sh(32768, 1, 100, "piso")["sin_reuso"] == 280376
+    assert A.costo_sh(98304, 1, 100, "piso")["sin_reuso"] == 841428
+
+
+@pytest.mark.parametrize("redondeo", ["piso", "techo"])
+def test_successive_halving_cuenta_sin_reuso(redondeo):
+    ev = OraculoSintetico(k=3, m=5, n=40, temperaturas=(0.0, 0.3, 0.7), semilla=2)
+    r = A.successive_halving(Contador(ev), n0=1, redondeo=redondeo)
+    teoria = A.costo_sh(5 ** 3 * 3, 1, 40, redondeo)
+    assert r["consultas_sin_reuso"] == teoria["sin_reuso"]
+    assert r["consultas"] == teoria["con_reuso"]
+
+
+def test_ucb1_constante_c_respeta_B():
+    ev = OraculoSintetico(k=3, m=4, n=50, semilla=1)
+    cand = A.espacio(Contador(ev))
+    for c in (0.5, 2.0, 8.0):
+        r = A.ucb1(Contador(ev, 300), cand, c=c)
+        assert r["consultas"] <= 300

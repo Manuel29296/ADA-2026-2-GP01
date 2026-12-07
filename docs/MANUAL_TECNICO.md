@@ -96,14 +96,18 @@ Si Colab se desconecta, se repiten los pasos 1–2 y la sesión: lo ya generado 
 
 Evalúa `entrega.json` y los tres archivos de `entregas/` (las configuraciones repetidas salen del caché). Las instancias sin verificador **no se descartan**: se generan sus respuestas y se guardan para calificarlas aparte. Salidas: `resultados_evaluacion_G01.json` (precisión sobre calificables y sobre el archivo completo, por algoritmo) y `resultados_evaluacion_G01.csv` (una fila por algoritmo e instancia: acierto, primera restricción violada, o la respuesta si no hay verificador).
 
-### 4.4 Pruebas (sin GPU)
+### 4.4 Casos de control (`controles_G01.py`, CPU)
+
+`python controles_G01.py {sh|recocido|ucb1|todos} [opciones]`. Los comandos y resultados esperados están en el README. Salidas en `resultados_controles/`: `<caso>_<fecha>.json` (llaves `caso`, `parametros`, `corridas`; en `ucb1` también `resumen`) y `<caso>_<fecha>.log`. En `sh`, cada corrida trae `rondas` (por ronda: `candidatos`, `n_r`, `pasan`, `mejor_ronda`, `consultas_ronda`), `consultas_sin_reuso`, `consultas`, `teoria` y tiempos. `successive_halving` acepta `redondeo="piso"|"techo"` y `ucb1` acepta la constante de exploración `c`.
+
+### 4.5 Pruebas (sin GPU)
 
 ```bash
 pip install -r requirements.txt   # o solo: pip install pytest numpy
 python -m pytest -q tests
 ```
 
-36 pruebas: formato de las entregas, corte por B sin gasto de más, caché sin cobro doble, exactitud del backtracking frente a fuerza bruta (con y sin cota estructural), costo de Successive Halving igual a la fórmula, respeto de B en uniforme y UCB1, y equivalencia entre la evaluación por lotes y la individual.
+40 pruebas: formato de las entregas, corte por B sin gasto de más, caché sin cobro doble, exactitud del backtracking frente a fuerza bruta (con y sin cota estructural), costo de Successive Halving igual a la fórmula, respeto de B en uniforme y UCB1, equivalencia entre la evaluación por lotes y la individual, y los controles de la guía (280 376 y 841 428 consultas).
 
 ## 5. Resultados de la ejecución entregada (GPU T4)
 
