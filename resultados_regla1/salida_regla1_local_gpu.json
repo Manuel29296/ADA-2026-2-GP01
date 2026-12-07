@@ -1,0 +1,14 @@
+{
+ "config": {
+  "rol": 6,
+  "estrategia": 2,
+  "formato": 0,
+  "estilo": 6,
+  "cierre": 3,
+  "temperatura": 0.0
+ },
+ "precision": 0.2,
+ "regla1": [],
+ "consultas": 1400,
+ "pasadas": 1
+}
